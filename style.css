@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #ffcc00;
+  padding: 20px;
+  text-align: center;
+}
+
+section {
+  padding: 20px;
+  margin: 10px;
+  background: white;
+  border-radius: 8px;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 1em;
+}
+button {
+  background-color: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+.cab-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #ffcc00;
+}
+video {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  border: 2px solid #333;
+  border-radius: 8px;
+}
+h2 {
+  text-align: center;
+  color: #333;
+  margin-top: 20px;
+}
+@media (max-width: 640px) {
+  body {
+    padding: 2%;
+  }
+  
+  form {
+    width: 24%;
+  }
+
+  video {
+    width: 100%;
+    height: auto;
+  }
+}
